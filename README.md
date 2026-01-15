@@ -21,8 +21,11 @@ Built with Next.js 16 • MongoDB • NextAuth.js • Tailwind CSS
 
 **Hero Kidz** is a modern, production-ready e-commerce platform specifically designed for selling educational toys that help children develop essential skills through play. The platform combines powerful features with an intuitive user experience, making it perfect for both customers and administrators.
 
-## Project Live Link: https:/hero-kidz-is1hesx2j-tanjirul-tushers-projects.vercel.app/
+<hr>
 
+## Project Live Link: 
+https://hero-kidz-is1hesx2j-tanjirul-tushers-projects.vercel.app/
+<br>
 ## ✨ Key Features
 
 ### 🔐 **Authentication System**
