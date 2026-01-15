@@ -13,8 +13,6 @@ Built with Next.js 16 • MongoDB • NextAuth.js • Tailwind CSS
 [![NextAuth](https://img.shields.io/badge/NextAuth-4.24-purple?style=for-the-badge)](https://next-auth.js.org/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-4.0-blue?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
 
-[🚀 Live Demo](#) • [📖 Documentation](#-documentation) • [💻 Installation](#-installation) • [🎯 Features](#-features)
-
 </div>
 
 ---
@@ -23,6 +21,7 @@ Built with Next.js 16 • MongoDB • NextAuth.js • Tailwind CSS
 
 **Hero Kidz** is a modern, production-ready e-commerce platform specifically designed for selling educational toys that help children develop essential skills through play. The platform combines powerful features with an intuitive user experience, making it perfect for both customers and administrators.
 
+## Project Live Link: https:/hero-kidz-is1hesx2j-tanjirul-tushers-projects.vercel.app/
 
 ## ✨ Key Features
 
@@ -64,11 +63,6 @@ Advanced cart management with dual storage:
 Complete order processing system:
 - ✅ **Checkout Form** - Comprehensive shipping information
 - ✅ **Form Validation** - Client-side validation for all fields
-- ✅ **Payment Methods**:
-  - Cash on Delivery
-  - bKash
-  - Nagad
-  - Credit/Debit Card
 - ✅ **Order Creation** - Secure order processing
 - ✅ **Order Confirmation** - Beautiful success page
 - ✅ **Order History** - View all past orders
@@ -81,16 +75,6 @@ Personal dashboard for users:
 - ✅ **Order Details** - View individual order information
 - ✅ **Quick Actions** - Easy navigation to cart and products
 
-### 🎨 **User Interface**
-Modern, responsive design:
-- ✅ **Responsive Layout** - Mobile, tablet, desktop optimized
-- ✅ **DaisyUI Components** - Beautiful, consistent UI
-- ✅ **Loading States** - Smooth loading indicators
-- ✅ **Success Animations** - Visual feedback for actions
-- ✅ **Error Handling** - User-friendly error messages
-- ✅ **Gradient Backgrounds** - Eye-catching hero sections
-- ✅ **Interactive Elements** - Hover effects and transitions
-- ✅ **Accessibility** - WCAG compliant design
 
 ### 📄 **Additional Pages**
 Complete website structure:
